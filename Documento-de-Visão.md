@@ -107,7 +107,7 @@ Reunião de sprint | Equipe do projeto| A cada 3 semanas|
 
 ## 6.4 Escalabilidade do projeto.
 
-Conflitos internos serão tratados primeiro entre a equipe e depois repassados aos professores.
+Conflitos internos serão tratados primeiro entre a equipe e depois repassados aos professores se necessário.
 
 ## 6.5 Gerenciamento de riscos.
 
