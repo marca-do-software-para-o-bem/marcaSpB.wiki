@@ -31,10 +31,10 @@ Implementação de uma marca mutante
 |**US04**|**Eu como** Profissional de marketing **Desejo** responder um questionário **Para que** direcione a área no qual atuo, e assim influenciar na marca que será gerada. | 8 ||F3|
 | **US05** | **Eu como** profissional de marketing  **Desejo**  alterar minhas marcas salvas de acordo com a minha necessidade   **Para que** eu possa ter uma implementação de marca mutante. | |  |F4
 | **US06** | **Eu como** profissional de marketing **Desejo** selecionar atributos sugeridos a partir do questionário **Para que** eu possa definir aqueles que mais combinam com minha marca. | |  |F4
-|**US07**|**Eu como** profissional de marketing **Desejo** Ter acesso aos parâmetros utilizados em uma marca **Para que** eu possa ter conhecimento do que foi utilizado e replicá-los caso deseje|||F4|
+|**US07**|**Eu como** profissional de marketing **Desejo** Ter acesso aos parâmetros utilizados em uma marca **Para que** eu possa ter conhecimento do que foi utilizado e replicá-los caso deseje|13||F4|
 | **US08** | **Eu como** profissional de marketing **Desejo** Conseguir mover as formas no eixo cartesiano   **Para que** ela fique de acordo com a identidade visual desejada|  |  |F4
 | **US09** | **Eu como** profissional de marketing **Desejo** Conseguir trocar as cores das formas através dos questionários feitos pelo aplicativo **Para que** ela fique de acordo com a identidade visual que eu desejar. |  |  |F4
-| **US10** | **Eu como** profissional de marketing **Desejo** inserir uma imagem de fundo **Para que** alguns recortes dela estejam presente dentro das formas da marca. |  |  |F4
-|**US11**|**Eu como** profissional de marketing **Desejo** possibilitar que minha marca seja pública **Para que** outras empresas possam visualizar e possivelmente se inspirar. |||F5|
-|**US12**|**Eu como** profissional de marketing **Desejo** visualizar as marcas públicas do app **Para que** eu possa tomar como referência. |||F5|
-|**US13**|**Eu como** profissional de marketing **Desejo** exportar a marca gerada como imagem **Para que** eu possa utilizar essa marca posteriormente em outros ambientes. |||F5|
+| **US10** | **Eu como** profissional de marketing **Desejo** inserir uma imagem de fundo **Para que** alguns recortes dela estejam presente dentro das formas da marca. | 40 |  |F4
+|**US11**|**Eu como** profissional de marketing **Desejo** possibilitar que minha marca seja pública **Para que** outras empresas possam visualizar e possivelmente se inspirar. |3||F5|
+|**US12**|**Eu como** profissional de marketing **Desejo** visualizar as marcas públicas do app **Para que** eu possa tomar como referência. |13||F5|
+|**US13**|**Eu como** profissional de marketing **Desejo** exportar a marca gerada como imagem **Para que** eu possa utilizar essa marca posteriormente em outros ambientes. |40||F5|
