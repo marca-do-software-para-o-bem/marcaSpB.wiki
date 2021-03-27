@@ -5,6 +5,7 @@
 | 14/02/2021 | 1.0 | Criação do documento. | José Aquiles |
 | 16/02/2021 | 1.1 | atualizando o documento | José Aquiles , João Victor, Pedro Bayma, Luciano Santos|
 | 18/02/2021 | 1.2 | Correções apontadas pelos professores | José Aquiles, João Vitor, Pedro Bayma, Cícero.
+| 27/03/2021 | 1.3 | Alteração da duração da sprint | José Aquiles|
 
 # 1.Introdução
 
@@ -101,7 +102,7 @@ Para medir o desempenho da equipe nas sprints será utilizado o gráfico de burn
 | Descrição | Área/Envolvidos | Periodicidade | Produtos Gerados |
 | -------- | -------- | -------- | ------- |
 |Comunicar situação do projeto|Equipe, professores | Semanal | 
-Reunião de sprint | Equipe do projeto| A cada 3 semanas| 
+Reunião de sprint | Equipe do projeto| A cada 1 semanas| 
 | | | | |
 
 
