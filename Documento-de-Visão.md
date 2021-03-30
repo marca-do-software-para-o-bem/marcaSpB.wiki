@@ -92,7 +92,7 @@ Desenvolvedor | IDE | VS Code| | |-|-|
 # 6 Processo de gerência de software
 ## 6.1 Planejamento das fases e interações do projeto
 
-As etapas de desenvolvimento obedecerão ao Scrum com sprints de 3 semanas com reuniôes no começo de cada para a retrospectiva da sprint anterior e planejamento da próxima sprint.
+As etapas de desenvolvimento obedecerão ao Scrum com sprints de 1 semanas com reuniôes no começo de cada para a retrospectiva da sprint anterior e planejamento da próxima sprint.
 Será criado um quadro kanban com a extensão zenhub
 
 ## 6.2 Processo de desenvolvimento e mensuração.
