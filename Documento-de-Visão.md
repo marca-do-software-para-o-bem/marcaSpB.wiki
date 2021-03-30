@@ -4,8 +4,9 @@
 | --- | --- | --- | --- |
 | 14/02/2021 | 1.0 | Criação do documento. | José Aquiles |
 | 16/02/2021 | 1.1 | atualizando o documento | José Aquiles , João Victor, Pedro Bayma, Luciano Santos|
-| 18/02/2021 | 1.2 | Correções apontadas pelos professores | José Aquiles, João Vitor, Pedro Bayma, Cícero.
+| 18/02/2021 | 1.2 | Correções apontadas pelos professores | José Aquiles, João Victor, Pedro Bayma, Cícero.
 | 27/03/2021 | 1.3 | Alteração da duração da sprint | José Aquiles|
+| 29/03/2021 | 1.4 | Adicionando django e postgresql como tecnologias | José Aquiles, João victor|
 
 # 1.Introdução
 
@@ -84,6 +85,8 @@ Desenvolvedor | IDE | VS Code| | |-|-|
 |Desenvolvedor| Framework de desenvolvimento | Flutter| 1.22.6 | |- |-|
 |Desenvolvedor| Gerenciador de containers| Docker| | |- |-|
 | Desenvolvedor | plugin de navegador | zenhub| | | |quadro kanban, gráficos de velocity e burndown |
+| Desenvolvedor | framework backend | django-rest framework | 3.12.4 | | | |
+| Desenvolvedor | banco de dados | postgreSQL | | | | | 
 
 
 # 6 Processo de gerência de software
