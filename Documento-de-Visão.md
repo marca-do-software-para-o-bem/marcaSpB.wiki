@@ -6,7 +6,7 @@
 | 16/02/2021 | 1.1 | atualizando o documento | José Aquiles , João Victor, Pedro Bayma, Luciano Santos|
 | 18/02/2021 | 1.2 | Correções apontadas pelos professores | José Aquiles, João Victor, Pedro Bayma, Cícero.
 | 27/03/2021 | 1.3 | Alteração da duração da sprint | José Aquiles|
-| 29/03/2021 | 1.4 | Adicionando django e postgresql como tecnologias | José Aquiles, João victor|
+| 29/03/2021 | 1.4 | Adicionando django e postgresql como tecnologias | José Aquiles, João Victor|
 
 # 1.Introdução
 
