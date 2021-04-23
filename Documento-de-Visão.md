@@ -138,5 +138,8 @@ Conflitos internos serão tratados primeiro entre a equipe e depois repassados a
 - Criação da visão do produto
 - Edição de texto em Markdown
 - Conceito de marca mutante
+- Utilização da API DjangoRest
+- Requisição da API no flutter
+- GitHub
 
 # 8 Referências
