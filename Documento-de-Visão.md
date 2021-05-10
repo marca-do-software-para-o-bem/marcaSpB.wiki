@@ -7,7 +7,7 @@
 | 18/02/2021 | 1.2 | Correções apontadas pelos professores | José Aquiles, João Victor, Pedro Bayma, Cícero.
 | 27/03/2021 | 1.3 | Alteração da duração da sprint | José Aquiles|
 | 29/03/2021 | 1.4 | Adicionando django e postgresql como tecnologias | José Aquiles, João Victor|
-
+| 10/05/2021 | 1.5 | Adicionando lições aprendidas | João Victor|
 # 1.Introdução
 
 
@@ -92,7 +92,7 @@ Desenvolvedor | IDE | VS Code| | |-|-|
 # 6 Processo de gerência de software
 ## 6.1 Planejamento das fases e interações do projeto
 
-As etapas de desenvolvimento obedecerão ao Scrum com sprints de 1 semanas com reuniôes no começo de cada para a retrospectiva da sprint anterior e planejamento da próxima sprint.
+As etapas de desenvolvimento obedecerão ao Scrum com sprints de 2 semanas com reuniôes no começo de cada para a retrospectiva da sprint anterior e planejamento da próxima sprint.
 Será criado um quadro kanban com a extensão zenhub
 
 ## 6.2 Processo de desenvolvimento e mensuração.
@@ -105,7 +105,7 @@ Para medir o desempenho da equipe nas sprints será utilizado o gráfico de burn
 | Descrição | Área/Envolvidos | Periodicidade | Produtos Gerados |
 | -------- | -------- | -------- | ------- |
 |Comunicar situação do projeto|Equipe, professores | Semanal | 
-Reunião de sprint | Equipe do projeto| A cada 1 semanas| 
+Reunião de sprint | Equipe do projeto| A cada 2 semanas| 
 | | | | |
 
 
@@ -135,11 +135,16 @@ Conflitos internos serão tratados primeiro entre a equipe e depois repassados a
 
 # 7 Lições aprendidas
 
-- Criação da visão do produto
-- Edição de texto em Markdown
-- Conceito de marca mutante
-- Utilização da API DjangoRest
-- Requisição da API no flutter
-- GitHub
+- Criação da visão do produto;
+- Edição de texto em Markdown;
+- Conceito de marca mutante;
+- Metodologia Scrum;
+- Utilização da API DjangoRest;
+- Requisição da API no flutter;
+- GitHub;
+- Conceitos iniciais da realização de testes unitários e de usuário;
+- Planejamento de testes;
+- Geração de Imagem através do Flutter;
+- Exportação da imagem gerada.
 
 # 8 Referências
