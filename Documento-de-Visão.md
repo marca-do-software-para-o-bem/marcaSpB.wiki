@@ -72,7 +72,7 @@ Criar uma aplicação que possibilite a implementação de uma marca que se adap
 | Perfil | Tipo de Hardware | Configurações | Qtd. planejada |Prazo estimado| Observação|
 | -------- | -------- | -------- |--- | --| ---|
 | Desenvolvedor | Desktop, Laptop|   | 5| -|-| 
-Teste| Smartphone| Android e iOS || -|-|  
+Teste| Smartphone| Android  || -|-|  
 
 
 ## 5.2 Software
