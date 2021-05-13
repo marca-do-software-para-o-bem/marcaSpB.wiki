@@ -23,7 +23,7 @@ Implementação de uma marca mutante
 
 ## Histórias de Usuário
 
-| Identificador | Estória | Pontuação | Priorização |Feature|
+| Identificador | história | Pontuação | Priorização |Feature|
 | :---: | --- |  :---: | :---: | :---:|
 | **US01** | **Eu como** profissional de marketing  **Desejo** me cadastrar no App(Nome) **Para que** possa ter acesso ao meu perfil e salvar minhas marcas. | 8 | Média | F1
 | **US02** | **Eu como** profissional de marketing  **Desejo** acessar meu perfil **Para que** possa vizualizar minhas marcas salvas e alterá-las quando necessário.| 5 | Média | F1
